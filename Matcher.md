@@ -1,13 +1,63 @@
 VeryNginx 会收到各种各样的Http请求，当我们定义一条规则（Action）的时候，我们可能会需要限定，这条规则只对一部分请求起作用，Matcher 就是匹配器，用来描述哪一部分 Http 是规则的目标。
 
-一个 Matcher 可以包含一个或者多个约束条件，当某一个请求满足 Matcher 中的全部条件时，就认为这个请求匹配上了这个Matcher。如果一个Matcher是空的，即没有包含任何条件，这种情况下这个Matcher会命中所有的请求。
+一个 Matcher 可以包含一个或者多个约束条件，当某个请求满足 Matcher 中的全部条件时，就认为这个请求匹配上了这个Matcher。如果Matcher是空的，即没有包含任何条件，这种情况下这个Matcher会命中所有的请求。
 
 目前支持以下几种约束：
 
-* Client IP
-* Domain
-* UserAgent
-* URI
-* Referer
-* Request Args
+**Client IP**
+
+客户端IP，对应Nginx变量 `remote_addr`
+
+支持的匹配方式:
+* 等于某个IP
+* 不等于某个IP
+
+**Host**
+
+客户访问时使用的域名，对应Nginx变量 `host`
+
+支持的匹配方式:
+* 等于某个字符串
+* 不等于某个字符串
+* 符合某个正则表达式
+* 不符合某个正则表达式
+
+**UserAgent**
+
+用户浏览器的UserAgent字段，对应Nginx变量 `http_user_agent` 
+>一些通过工具发起的请求可能会有特别的UserAgent，或者没有这个字段，也可能伪造成普通的浏览器
+
+支持的匹配方式:
+* 等于某个字符串
+* 不等于某个字符串
+* 符合某个正则表达式
+* 不符合某个正则表达式
+* 为空，即Http头中没有这个字段
+
+**URI**
+
+请求路径，对应Nginx中的变量 `uri` ，表示访问地址中域名之后的部分
+> 例如访问 http://www.abc.com/test/book.html 时，uri值为 /test/book.html
+
+支持的匹配方式:
+* 等于某个字符串
+* 不等于某个字符串
+* 符合某个正则表达式
+* 不符合某个正则表达式
+
+**Referer**
+
+请求来源网页，对应Nginx中的变量 `http_referer` ，表示访问者的来源页面。
+
+支持的匹配方式:
+* 等于某个字符串
+* 不等于某个字符串
+* 符合某个正则表达式
+* 不符合某个正则表达式
+* 为空，即Http头中没有这个字段
+
+**Request Args**
+
+请求参数
+
 
