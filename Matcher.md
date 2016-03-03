@@ -58,6 +58,15 @@ VeryNginx 会收到各种各样的Http请求，当我们定义一条规则（Act
 
 **Request Args**
 
-请求参数
+请求参数匹配
 
+VeryNginx可以智能的从uri字符串后面，以及请求体(body)内提取参数的值
+>注：目前只支持在请求的content-type为application/x-www-form-urlencoded时，从请求体内提取参数
 
+这个条件可以输入两个字段，name 和 value。name是可选的，如果输入name，则只把符合name条件的参数值和value作匹配；如果不输入name，就会把所有的参数值拿来和value进行匹配。
+
+支持的匹配方式:
+* 等于某个字符串
+* 不等于某个字符串
+* 符合某个正则表达式
+* 不符合某个正则表达式
