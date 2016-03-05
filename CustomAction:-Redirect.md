@@ -32,17 +32,6 @@ new_address = gsub( uri, re,redirect_to )
 
 其中 re 为规则中定义的Regex，redirect_to 为规则中定义的 Redirect to 项目
 
-_示例1_ : 
-
-VeryNginx默认访问路径是 /veryngingx/dashboard/index.html, 我们想缩短到 /vn/index.html, 可以作以下配置:
-
->Matcher: URI ≈ ^/vn
-
->Regex: ^/vn/(.*)
-
->Redirect to: /verynginx/dashboard/$1
-
-添加规则之后，通过 /vn/index.html 即可访问配置面板
 
 #### 注意事项
 
