@@ -2,6 +2,10 @@
 
 Redirect可以将一个请求重定向到另外一个地址
 
+#### 背景知识
+
+[Matcher](https://github.com/alexazhou/VeryNginx/wiki/Matcher)
+
 #### 配置
 
 可以定义多条规则，每条规则包含以下参数
