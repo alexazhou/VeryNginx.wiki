@@ -1,12 +1,12 @@
-#### 功能介绍
+### 功能介绍
 
 Redirect可以将一个请求重定向到另外一个地址
 
-#### 背景知识
+### 背景知识
 
 [Matcher](https://github.com/alexazhou/VeryNginx/wiki/Matcher)
 
-#### 配置
+### 配置说明
 
 可以定义多条规则，每条规则包含以下参数
 
@@ -15,14 +15,22 @@ Redirect可以将一个请求重定向到另外一个地址
 * RegEx
 * Redirect to
 
-#### 执行过程
+### 执行过程
 
 **寻找规则**
 
 每收到一个请求，VeryNginx将按照从上到下(序号递增)的顺序，取每一条规则的 Matcher 进行匹配测试，当找到第一个符合的Matcher时，即由这一条规则进行处理，停止后续匹配。
 
-**处理**
+**应用规则**
 
+当 Redirect to 项为空时， 请求将被重定向到Redirect to 项填写的地址。
+当 Redirect to 项不为空时，新地址由gsub算法生成:
+
+`
+new_address = gsub( uri, re,redirect_to )
+`
+
+其中 re 为规则中定义的Regex，redirect_to 为规则中定义的 Redirect to 项目
 
 
 #### 注意事项
