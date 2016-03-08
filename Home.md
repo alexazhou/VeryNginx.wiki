@@ -1,12 +1,11 @@
-## 原理介绍
 
-## 自定义行为
+## Custom Action
 
 **Matcher**
 
 * [Matcher](https://github.com/alexazhou/VeryNginx/wiki/Matcher)
 
-**Custom Action**
+**Action**
 
 * [Scheme Lock](https://github.com/alexazhou/VeryNginx/wiki/CustomAction:-Scheme-Lock)
 * [Redirect](https://github.com/alexazhou/VeryNginx/wiki/CustomAction:-Redirect)
@@ -14,4 +13,7 @@
 * [Browser Verify](https://github.com/alexazhou/VeryNginx/wiki/CustomAction:-Browser-Verify)
 * [Filter](https://github.com/alexazhou/VeryNginx/wiki/CustomAction:-Filter)
 
+## Thanks
+
+[User](https://github.com/alexazhou/VeryNginx/wiki/Thanks)
 
