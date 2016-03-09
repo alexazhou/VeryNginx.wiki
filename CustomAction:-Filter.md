@@ -12,9 +12,8 @@ Filter可以阻止访问请求，并返回指定的状态码
 
 * Enable
 * Matcher
-* Verify Type
-  * Cookies
-  * JavaScript
+* Action
+* Return Code
 
 ### 执行过程
 
@@ -24,7 +23,9 @@ Filter可以阻止访问请求，并返回指定的状态码
 
 **应用规则**
 
+当 Action 项为 accept 时， 不进行任何动作，继续按照正常流程处理
 
+当 Action 项为 block 时，拦截请求，并返回 Return code 项指定的状态码
 
 ### 注意事项
 
