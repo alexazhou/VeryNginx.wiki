@@ -19,4 +19,4 @@
 
 ## Thanks
 
-[User](https://github.com/alexazhou/VeryNginx/wiki/Thanks)
+[VeryNginx thanks for the help](https://github.com/alexazhou/VeryNginx/wiki/Thanks)
