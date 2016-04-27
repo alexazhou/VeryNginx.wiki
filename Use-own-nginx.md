@@ -1,4 +1,6 @@
-VeryNginx 基于 OpenResty 开发，运行 VeryNginx 需要有 OpenResty 环境。VeryNginx 附带的 install.py 脚本可以自动安装 OpenResty。当然你也可以使用自己编译的 Nginx（OpenResty）。如果想使用自己编译的 Nginx，请参考以下说明
+VeryNginx 基于 OpenResty 开发，运行 VeryNginx 需要有 OpenResty 环境。
+
+VeryNginx 附带的 install.py 脚本可以自动安装 OpenResty。当然你也可以使用自己编译的 Nginx（OpenResty）。
 
 ### 目录结构
 
@@ -17,7 +19,7 @@ VeryNginx 基于 OpenResty 开发，运行 VeryNginx 需要有 OpenResty 环境�
 
 如果仅安装 VeryNginx，openresty目录将不会生成
 
-### 使用自己的 Nginx
+### 如果你想使用自己编译的 Nginx
 
 1，首先安装 VeryNginx
 
