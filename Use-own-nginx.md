@@ -22,10 +22,17 @@ VeryNginx 基于 OpenResty 开发，运行 VeryNginx 需要有 OpenResty 环境�
 1，首先安装 VeryNginx
 
 2，然后将 Git 仓库中的 nginx.conf 拷贝作为自己 Nginx 的配置文件。如果需要的话，可以在其中加入自己的 Nginx 配置。
+>注：这个配置文件在普通的 Nginx 配置文件基础上添加了三条 Include 指令来实现功能，分别为
+* include /opt/verynginx/verynginx/nginx_conf/in_external.conf; 
+* include /opt/verynginx/verynginx/nginx_conf/in_http_block.conf; 
+* include /opt/verynginx/verynginx/nginx_conf/in_server_block.conf; 
+>
+以上三条指令分别放在 http 配置块外部，http 配置块内部，server 配置块内部，在修改时请保留这三条。如果添加了新的 Server 配置块或 http 配置块，也需要在新的块内部加入对应的 include 行。
+
 
 3，然后启动自己编译的 Nginx 即可。
 
-注意：VeryNginx 使用到了以下模块，自己编译 Nginx 时，需要包含以下模块才能正常使用。
+##### 注意：VeryNginx 使用到了以下模块，自己编译 Nginx 时，需要包含以下模块才能正常使用。
 * lua-nginx-module
 * http_stub_status_module
 * lua-cjson library
