@@ -29,7 +29,11 @@ VeryNginx 附带的 install.py 脚本可以自动安装 OpenResty。当然你也
 * include /opt/verynginx/verynginx/nginx_conf/in_http_block.conf; 
 * include /opt/verynginx/verynginx/nginx_conf/in_server_block.conf; 
 >
-以上三条指令分别放在 http 配置块外部，http 配置块内部，server 配置块内部，在修改时请保留这三条。如果添加了新的 Server 配置块或 http 配置块，也需要在新的块内部加入对应的 include 行。
+以上三条指令分别放在 http 配置块外部，http 配置块内部，server 配置块内部，在修改时请保留这三条。
+>
+当然也可以使用自己的 nginx.conf 配置文件，把这三条 include 指令加入对应的地方即可。
+>
+如果添加了新的 Server 配置块或 http 配置块，也需要在新的块内部加入对应的 include 行。
 
 
 3，然后启动自己编译的 Nginx 即可。
