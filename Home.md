@@ -11,7 +11,7 @@
 * [Redirect](https://github.com/alexazhou/VeryNginx/wiki/CustomAction:-Redirect)
 * [URI Rewrite](https://github.com/alexazhou/VeryNginx/wiki/CustomAction:-URI-Rewrite)
 * [Browser Verify](https://github.com/alexazhou/VeryNginx/wiki/CustomAction:-Browser-Verify)
-* [Frequency Limit](https://github.com/alexazhou/VeryNginx/wiki/Frequency-Limit)
+* [Frequency Limit](https://github.com/alexazhou/VeryNginx/wiki/CustomAction:-Frequency-Limit)
 * [Filter](https://github.com/alexazhou/VeryNginx/wiki/CustomAction:-Filter)
 
 **Action Execute Order**
