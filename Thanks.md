@@ -5,6 +5,8 @@
 * 爱笑的眼睛
 * liwanglin12
 * msg7086
+* Ajay Kemparaj
+* Alan Chan
 
 ## Software
 
