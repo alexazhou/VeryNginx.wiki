@@ -1,10 +1,17 @@
-### 致谢
-### Thanks
+### Thanks 
 
-感谢这些朋友的帮助，是你们让VeryNginx变的更好
+## People
 
-Thanks for the help of these people，you let VeryNginx become better
+### Thanks for the help of these people ，you let VeryNginx become better
 
 * 爱笑的眼睛
 * liwanglin12
 * msg7086
+
+## Software
+
+* OpenResty( lua_nginx_module )
+> VeryNginx is based on OpenResty
+
+* lua_nginx_waf
+> This is a old waf, VeryNginx has learned a lot from it.
