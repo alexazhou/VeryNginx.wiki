@@ -1,5 +1,3 @@
-### Thanks 
-
 ## People
 
 ##### Thanks for the help of these people ，you let VeryNginx become better
