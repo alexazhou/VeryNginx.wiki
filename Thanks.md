@@ -2,7 +2,7 @@
 
 ## People
 
-### Thanks for the help of these people ，you let VeryNginx become better
+##### Thanks for the help of these people ，you let VeryNginx become better
 
 * 爱笑的眼睛
 * liwanglin12
