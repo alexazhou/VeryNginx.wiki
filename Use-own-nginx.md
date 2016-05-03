@@ -41,5 +41,9 @@ VeryNginx 附带的 install.py 脚本可以自动安装 OpenResty。当然你也
 ##### 注意：VeryNginx 使用到了以下模块，自己编译 Nginx 时，需要包含以下模块才能正常使用。
 * lua-nginx-module
 * http_stub_status_module
-* lua-cjson library
-* lua-resty-core
+* with-http_ssl_module
+
+>
+注：
+* VeryNginx 需要用到 lua-cjson library，lua-resty-core。这两个模块都包含在 lua-nginx-module 中了，所以不需要手工集成。
+* 如果 Nginx 运行出错，请查看 nginx error log 查看相信的出错信息，或许会有帮助。
