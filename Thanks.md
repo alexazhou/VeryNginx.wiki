@@ -7,6 +7,7 @@
 * msg7086
 * Ajay Kemparaj
 * Alan Chan
+* halfcrazy
 
 ## Software
 
