@@ -22,6 +22,10 @@
 
 * [Summary](https://github.com/alexazhou/VeryNginx/wiki/Summary)  
 
+##
+
+* [Trouble-Shooting](https://github.com/alexazhou/VeryNginx/wiki/Trouble-Shooting)  
+
 ## Thanks
 
 [VeryNginx thanks for the help](https://github.com/alexazhou/VeryNginx/wiki/Thanks)
