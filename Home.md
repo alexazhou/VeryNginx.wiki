@@ -22,7 +22,7 @@
 
 * [Summary](https://github.com/alexazhou/VeryNginx/wiki/Summary)  
 
-##
+## Install
 
 * [Trouble-Shooting](https://github.com/alexazhou/VeryNginx/wiki/Trouble-Shooting)  
 
