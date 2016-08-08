@@ -23,4 +23,4 @@
 > 执行 chmod -R 777 /opt/verynginx/verynginx/configs
 
 2, nginx 设置的 client body 太小，导致请求体被缓存到文件，导致 lua 代码没有获取到请求体。
-> 在nginx.conf中增加一句，client_max_body_size 10m;client_body_buffer_size 64k;
+> 在nginx.conf中增加一句，client_body_buffer_size 128k;
