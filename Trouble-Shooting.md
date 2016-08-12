@@ -24,8 +24,13 @@
 
 #### Q: 无法保存配置
 
-1, nginx 进程对 /opt/verynginx/verynginx/configs/ 无写权限
+VeryNginx 的前端面版是一个单页面应用( SPA )，首先为了确定配置是否被保存，可以刷新页面重新登入面版本，查看修改配置的是否存在，如果存在，那么表示配置已经被保存了，此时配置应该被已经被保存到了 ```/opt/verynginx/verynginx/config/config.json``` 中。如果保存失败，可能有以下原因：
+
+1，未点击保存按钮
+> 修改配置后，页面底部会出现一个浮动条，提示保存，在点击浮动条上的保存按钮之后，配置才会进行写入
+
+2, nginx 进程对 /opt/verynginx/verynginx/configs/ 无写权限
 > 执行 chmod -R 777 /opt/verynginx/verynginx/configs
 
-2, nginx 设置的 client body 太小，导致请求体被缓存到文件，导致 lua 代码没有获取到请求体。
+3, nginx 设置的 client body 太小，导致请求体被缓存到文件，导致 lua 代码没有获取到请求体，保存时会提示请求失败
 > 在nginx.conf中增加一句，client_body_buffer_size 128k;
