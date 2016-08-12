@@ -17,6 +17,11 @@
 1，nginx.conf 中指定了使用 nginx 用户来执行程序，而系统里缺少 nginx 用户，所以无法运行
 > adduser nginx
 
+2，如果是使用自己的配置无法启动，那么为了排除配置问题，可以先使用 VeryNginx 自带的 nginx.conf 来运行 nginx。如果可以运行，那么说明是配置的原因，仔细对比能工作和不能工作的配置，找到出问题的地方进行修正即可。
+
+3，为了排除权限问题，可以使用 root 用户来运行 nginx 试试。方法是在 nginx.conf 中：
+>将 ```user nginx;``` 修改成 ```user root;``` 
+
 #### Q: 无法保存配置
 
 1, nginx 进程对 /opt/verynginx/verynginx/configs/ 无写权限
