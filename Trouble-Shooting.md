@@ -1,6 +1,6 @@
 在安装和使用 VeryNginx 的过程中可能会遇到一些问题，下面列举了常见的问题及对应的解决方案，供参考。
 
-#### Q: run "python instal.py install all" failed 
+#### Q: run "python instal.py install all" failed ？
 
 1, 因为缺少 gcc 所以无法编译
 > yum install gcc 
@@ -12,7 +12,7 @@
 3, 复制文件失败
 >使用 sudo 来运行安装脚本
 
-#### Q: 启动失败
+#### Q: 启动失败 ？
 
 1，nginx.conf 中指定了使用 nginx 用户来执行程序，而系统里缺少 nginx 用户，所以无法运行
 > adduser nginx
@@ -23,9 +23,9 @@
 3，为了排除权限问题，可以使用 root 用户来运行 nginx 试试。方法是在 nginx.conf 中：
 >将 ```user nginx;``` 修改成 ```user root;``` 
 
-#### Q: 无法保存配置
+#### Q: 无法保存配置 ？
 
-VeryNginx 的前端面版是一个单页面应用( SPA )，首先为了确定配置是否被保存，可以刷新页面重新登入面版本，查看修改配置的是否存在，如果存在，那么表示配置已经被保存了，此时配置应该被已经被保存到了 ```/opt/verynginx/verynginx/config/config.json``` 中。如果保存失败，可能有以下原因：
+VeryNginx 的前端面版是一个单页面应用( SPA )，首先为了确定配置是否被保存，可以刷新页面重新登入控制面版，查看修改配置过的配置是否存在，如果存在，那么表示配置已经被保存了，此时配置应该被已经被保存到了 ```/opt/verynginx/verynginx/config/config.json``` 中。如果保存失败，可能有以下原因：
 
 1，未点击保存按钮
 > 修改配置后，页面底部会出现一个浮动条，提示保存，在点击浮动条上的保存按钮之后，配置才会进行写入
