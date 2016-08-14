@@ -6,9 +6,19 @@
 > yum install gcc 
 
 2, 缺少一些必要的库，如 openssl, PCRE，导致编译不成功 
->yum install pcre pcre-devel 
 
->yum install openssl openssl-devel 
+**fedora** / **centos** 下可以执行以下命令
+```
+yum install pcre pcre-devel 
+yum install openssl openssl-devel 
+```
+
+如果你使用的是 **ubuntu**，那么需要
+
+```
+apt-get install libssl libssl-dev
+apt-get install libpcre3 libpcre3-dev
+```
 
 3, 复制文件失败
 >使用 sudo 来运行安装脚本
