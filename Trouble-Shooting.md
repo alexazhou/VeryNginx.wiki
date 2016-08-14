@@ -7,6 +7,7 @@
 
 2, 缺少一些必要的库，如 openssl, PCRE，导致编译不成功 
 >yum install pcre pcre-devel 
+
 >yum install openssl openssl-devel 
 
 3, 复制文件失败
