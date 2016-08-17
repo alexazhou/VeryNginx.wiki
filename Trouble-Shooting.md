@@ -34,6 +34,10 @@ apt-get install libpcre3 libpcre3-dev
 3，为了排除权限问题，可以使用 root 用户来运行 nginx 试试。方法是在 nginx.conf 中：
 >将 ```user nginx;``` 修改成 ```user root;``` 
 
+#### Q: 无法访问控制面板 / 控制面板工作不正常？
+
+1, 可以先使用 chrome 或 safari 浏览器，排除浏览器不兼容的可能
+
 #### Q: 无法保存配置 ？
 
 VeryNginx 的前端面版是一个单页面应用( SPA )，首先为了确定配置是否被保存，可以刷新页面重新登入控制面版，查看修改配置过的配置是否存在，如果存在，那么表示配置已经被保存了，此时配置应该被已经被保存到了 ```/opt/verynginx/verynginx/config/config.json``` 中。如果保存失败，可能有以下原因：
