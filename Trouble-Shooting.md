@@ -66,6 +66,7 @@ VeryNginx 的前端面版是一个单页面应用( SPA )，首先为了确定配
 * VeryNginx 的安装方法( 脚本自动安装 / 手动编译安装 / 和 Tengine 一起安装等等)
 * 所使用的 Nginx 配置 / 能让故障发生的最小 nginx 配置
 * 详细的故障现象
+* Nginx **access.log** / **error.log** 片段 
 * 以及其它一切你认为有用的信息
 
 发送到: alexazhou@163.com ，我会尽可能及时的回复你
