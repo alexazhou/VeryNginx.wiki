@@ -54,7 +54,7 @@ VeryNginx 的前端面版是一个单页面应用( SPA )，首先为了确定配
 > 在 nginx.conf 中 http 部分增加一句，client_body_buffer_size 128k;
 
 4，nginx 以 nobody 方式运行
-> 如果 nginx.conf 中定义了 user nobody 可能导致无法保存配置，去掉这项配置，或者指定成正常的用户就可以解决问题
+> 如果 nginx.conf 中定义了 user nobody; 将可能导致无法保存配置，去掉这项配置，或者指定成正常的用户即可
 
 ### 技术支持
 如果看了以上，还是没有搞定 / 遇到其他问题 / 怀疑程序有 bug ?
