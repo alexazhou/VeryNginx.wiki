@@ -51,7 +51,10 @@ VeryNginx 的前端面版是一个单页面应用( SPA )，首先为了确定配
 > 执行 chmod -R 777 /opt/verynginx/verynginx/configs
 
 3, nginx 设置的 client body 太小，导致请求体被缓存到文件，导致 lua 代码没有获取到请求体，保存时会提示请求失败
-> 在nginx.conf中增加一句，client_body_buffer_size 128k;
+> 在 nginx.conf 中 http 部分增加一句，client_body_buffer_size 128k;
+
+4，nginx 以 nobody 方式运行
+如果 nginx.conf 中定义了 user nobody 可能导致无法保存配置，去掉这项配置，或者指定成正常的用户就可以解决问题
 
 ### 技术支持
 如果看了以上，还是没有搞定 / 遇到其他问题 / 怀疑程序有 bug ?
